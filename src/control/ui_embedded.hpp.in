@@ -1,0 +1,4 @@
+#pragma once
+namespace opendrip::control {
+inline constexpr const char* index_html = R"ODHTML(@OPENDRIP_CONTROL_HTML@)ODHTML";
+}

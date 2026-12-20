@@ -1,0 +1,7 @@
+{
+  "status": "metrics-recovered-from-baseline",
+  "note": "The three metric files are raw bytes from the 1.21.4 baseline image. RGBA atlas pixels are not part of this directory; see ../optional-fonts/provenance.json.",
+  "source": "analysis/driplite-lunar-1.21.4-pid34088/driplite-candidate.memory.bin",
+  "source_capture_sha256": "9cdbb4ade1713b4dc08e32310bd0bc2344d8c391742f0f290a5603c2bc117f58",
+  "files": ["metrics-0.bin", "metrics-1.bin", "metrics-2.bin"]
+}

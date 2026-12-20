@@ -1,0 +1,46 @@
+{
+  "status": "reference-atlases",
+  "note": "The four RGBA8 atlases (text 1148x1148, icon 512x512, equipment 768x16, glint 64x64) are embedded in libdrip_lite as the default Drip 3.3 resources; OPENDRIP_FONT_DIR can override individual sheets for diagnostics. atlas-0/1/2 come from the prior PID 28584 capture and match the live PID 39260 SHA-256 values; atlas-3 was added from live Drip 1.8.9 PID 39260 on 2026-12-15. The three metric blocks in resources/fonts come from the two agreed images.",
+  "source_capture": "analysis/driplite-hud-atlas-20261026-pid28584/capture.json",
+  "source_capture_sha256": "6d626261d4d1e9f03607144b9404f312aebb66d9167205ae70e4781a2609be5f",
+  "pid": 28584,
+  "creation_filetime": 134374737364113232,
+  "host": "Lunar Client 1.8.9 (v2.23.8-2643)",
+  "selector": 15,
+  "format": "LE uint32 width,height followed by unchanged RGBA8; no row flip",
+  "atlases": [
+    {
+      "file": "atlas-0.rgba8",
+      "width": 1148,
+      "height": 1148,
+      "raw_sha256": "1864847cd80a4cfb349e3777d43b6ab25f0335c56d935f1c43dcf04684e12360",
+      "file_sha256": "a8efa1bf76aa8055ac7616133ff4284bf8287c7214f730086b06225d19a8a7f0",
+      "stable_reread": true
+    },
+    {
+      "file": "atlas-1.rgba8",
+      "width": 512,
+      "height": 512,
+      "raw_sha256": "a289e5e4476275106af00e90fd8b3035cd2cc2b95e580b50a3b4455f9143ce93",
+      "file_sha256": "590ecd6ee254b0c71c2ed2ef04e62c129772b7fa02c9e5cfd992000f8bb44fab",
+      "stable_reread": true
+    },
+    {
+      "file": "atlas-2.rgba8",
+      "width": 768,
+      "height": 16,
+      "raw_sha256": "529c0097556448c8f034c6ab72962309cd5ecab851b31eeaa74f8fb4a6f8afa8",
+      "file_sha256": "9c8196dcdf1b6ec2442716276622648f49662f9842b05e2bd14cf72d74b1baa4",
+      "stable_reread": true
+    },
+    {
+      "file": "atlas-3.rgba8",
+      "width": 64,
+      "height": 64,
+      "raw_sha256": "88569e1aed1c8ec7dad47558537f4c67b7cca7d67908fbd8bc7d5b18565514c6",
+      "file_sha256": "bd90655df37a3e619c09f032290a2c3c1fbd6d073f08239b80c711263b978f1a",
+      "stable_reread": false,
+      "source": "live Drip 1.8.9 PID 39260 atlas descriptor +0x30, 2026-12-15"
+    }
+  ]
+}

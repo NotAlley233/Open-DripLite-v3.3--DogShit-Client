@@ -1,0 +1,18 @@
+# Local sample inputs
+/MockReplayNice_data/
+/crack/*.exe
+/crack/unpacked/
+/crack/MockReplayNice_data/
+/1.8.9/*.memory.bin
+/1.21.4/*.memory.bin
+/1.8.9/driplite_library_dump.c
+/1.21.4/driplite_library_dump.c
+/DripLite3.3 Cracked with WebGui.exe
+
+# Local builds and IDE state
+/build/
+/build-plan/
+/out/
+/.vs/
+/CMakeUserPresets.json
+__pycache__/
